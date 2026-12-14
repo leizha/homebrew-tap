@@ -24,9 +24,8 @@ class Beanview < Formula
   def caveats
     <<~EOS
       Run beanview or beanview ~/Pictures.
-      To show Beanview in Finder's Applications folder for your account:
-        mkdir -p ~/Applications
-        ln -s "#{opt_libexec}/Beanview.app" ~/Applications/Beanview.app
+      To add Beanview to /Applications, install the companion cask:
+        brew install --cask leizha/tap/beanview-app
     EOS
   end
 
